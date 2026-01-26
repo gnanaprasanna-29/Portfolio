@@ -1,0 +1,251 @@
+<html>
+<head>
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="portfolio.css">
+</head>
+<body>
+    <nav class="navbar">
+        <h1 class="navbar-title">My Portfolio</h1>
+        <div class="navbar-links">
+            <a href="#about">About</a>
+            <a href="#education">Education</a>
+            <a href="#experience">Experience</a>
+            <a href="#skills">Skills</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+
+    <!-- About -->
+    <section id="about" class="about-section">
+        <div class="profile-pic" style="display:flex; align-items:center; justify-content:center; background:#1565c0; color:white; font-size:3em; font-weight:bold; margin-top: 80px; overflow: hidden;">
+            <img src="profile.jpg" style="width: 100%; height: 100%; object-fit: cover; border-radius: 50%;" alt="Profile Picture"/>
+        </div>
+        <div class="my-name">Duvvu Gnana Prasanna</div>
+        <div style="font-size:1.2em; color:#333; margin-bottom: 18px; text-align:center;">
+            Computer Science Student &amp; Aspiring Software Developer
+        </div>
+        <div style="max-width:500px; color:#444; text-align:center; line-height:1.6;">
+            Passionate about creating innovative solutions through code. Currently pursuing my degree in Computer Science with a focus on full-stack development. Always eager to learn and take on new challenges.
+        </div>
+        <button onclick="scrollToContact()"
+            style="margin-top: 24px; padding: 12px 28px; background: #1565c0; color: #fff; border: none; border-radius: 6px; font-size: 1.08em; font-weight: 600; cursor: pointer; display: flex; align-items: center; gap: 10px;">
+            <img src="https://img.icons8.com/material-outlined/24/ffffff/secured-letter.png" alt="Contact" style="vertical-align: middle;"/>
+            Get in Touch
+        </button>
+    </section>
+
+    <!-- Education -->
+    <section id="education" class="about-section">
+        <div style="font-weight:bold; font-size:1.4em; margin-top:100px;">Education</div>
+        <div style="height:18px;"></div>
+        <div style="font-size:1.1em; color:#444; text-align:center;">
+            My acadamic journey and achievements
+        </div>
+        <!-- BTech -->
+        <div style="width: 500px; margin: 24px auto 0 auto; background: #f5faff; border-radius: 12px; box-shadow: 0 2px 8px rgba(21,101,192,0.08); padding: 24px 32px; border: 2px solid #1565c0;">
+            <div style="display: flex; justify-content: space-between; align-items: center;">
+                <div style="font-size:1.15em; font-weight:600; color:#222;">BTech in Computer Science Engineering</div>
+                <div style="font-size:1em; color:#1565c0; font-weight:500;">2024 - 2027</div>
+            </div>
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-top: 10px;">
+                <div style="color:#1565c0; font-weight:500;">Vishnu Institute of Technology</div>
+                <div style="color:#1565c0; font-weight:500;">CGPA: 8.7</div>
+            </div>
+            <div style="margin-top: 16px; color: #333; font-size: 0.80em; text-align: left;">
+                Focused on software development and fullstack development with hands-on projects and research opportunities.
+            </div>
+            <div style="margin-top: 28px; font-weight:600; font-size:1.08em; text-align:left;">
+                Relevant Coursework :
+            </div>
+            <div style="margin-top: 12px; display: flex; flex-wrap: nowrap; gap: 4px; justify-content: center;">
+                <span style="border: 1px solid #1565c0; color: #1565c0; border-radius: 4px; padding: 1px 5px; background: #e3f0fb; font-weight:500; font-size:0.80em; white-space:nowrap;">Data Structures</span>
+                <span style="border: 1px solid #1565c0; color: #1565c0; border-radius: 4px; padding: 1px 5px; background: #e3f0fb; font-weight:500; font-size:0.80em; white-space:nowrap;">Algorithms</span>
+                <span style="border: 1px solid #1565c0; color: #1565c0; border-radius: 4px; padding: 1px 5px; background: #e3f0fb; font-weight:500; font-size:0.80em; white-space:nowrap;">Database System</span>
+                <span style="border: 1px solid #1565c0; color: #1565c0; border-radius: 4px; padding: 1px 5px; background: #e3f0fb; font-weight:500; font-size:0.80em; white-space:nowrap;">Software Engineering</span>
+                <span style="border: 1px solid #1565c0; color: #1565c0; border-radius: 4px; padding: 1px 5px; background: #e3f0fb; font-weight:500; font-size:0.80em; white-space:nowrap;">Web Development</span>
+            </div>
+        </div>
+        <!-- Diploma -->
+        <div style="width: 500px; margin: 24px auto 0 auto; background: #f5faff; border-radius: 12px; box-shadow: 0 2px 8px rgba(21,101,192,0.08); padding: 24px 32px; border: 2px solid #1565c0;">
+            <div style="display: flex; justify-content: space-between; align-items: center;">
+                <div style="font-size:1.08em; font-weight:600; color:#222;">Diploma in Computer Engineering</div>
+                <div style="font-size:1em; color:#1565c0; font-weight:500;">2021 - 2024</div>
+            </div>
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-top: 10px;">
+                <div style="color:#1565c0; font-weight:500;">Government Polytechnic Srikakulam</div>
+                <div style="color:#1565c0; font-weight:500;">CGPA: 80</div>
+            </div>
+            <div style="margin-top: 16px; color: #333; font-size: 0.88em; text-align: left;">
+                Graduated Diploma and one step closer to the dream.
+            </div>
+            <div style="margin-top: 22px; font-weight:600; font-size:1.05em; text-align:left;">
+                Relevant Coursework :
+            </div>
+            <div style="margin-top: 10px; display: flex; flex-wrap: nowrap; gap: 6px; justify-content: flex-start;">
+                <span style="border: 1px solid #1565c0; color: #1565c0; border-radius: 5px; padding: 2px 8px; background: #e3f0fb; font-weight:500; font-size:0.88em; white-space:nowrap;">Computer Science</span>
+                <span style="border: 1px solid #1565c0; color: #1565c0; border-radius: 5px; padding: 2px 8px; background: #e3f0fb; font-weight:500; font-size:0.88em; white-space:nowrap;">Frontend Development</span>
+                <span style="border: 1px solid #1565c0; color: #1565c0; border-radius: 5px; padding: 2px 8px; background: #e3f0fb; font-weight:500; font-size:0.88em; white-space:nowrap;">Mathematics</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="about-section">
+        <div style="font-weight:bold; font-size:1.4em; margin-top:100px;">My Work Experience</div>
+        <div style="height:18px;"></div>
+        <div style="font-size:1.1em; color:#444; text-align:center;">
+            My professional and project experience
+        </div>
+        <div style="width: 500px; margin: 24px auto 0 auto; background: #f5faff; border-radius: 12px; box-shadow: 0 2px 8px rgba(21,101,192,0.08); padding: 24px 32px; border: 2px solid #1565c0;">
+            <div style="display: flex; justify-content: space-between; align-items: center;">
+                <div style="font-size:1.08em; font-weight:600; color:#222;">Hippocloud Technologies PVT LTD</div>
+                <div style="font-size:1em; color:#1565c0; font-weight:500;">Dec 2023 - Apr 2024</div>
+            </div>
+            <div style="margin-top: 10px; color:#1565c0; font-weight:500;">
+                Intern - Web Developer 
+            </div>
+            <div style="margin-top: 16px; color: #333; font-size: 0.98em; text-align: left;">
+                Created and styled web pages using HTML, CSS and Django's templating engine to ensure a seamless user experience. Built and maintained web applications using Django's Models-Views-Templates(MVT) architecture. Designed and managed database schemas using Django ORM and SQLite, while also creating and customizing Django forms for efficient user input handling, including validation and error management. Developed Django views and URL routing, handling user requests and redering dynamic content identified and fixed bugs, improved code efficiency, and enhanced application performance.
+            </div>
+            <div style="margin-top: 18px; display: flex; align-items: center; color: #1565c0; font-weight: 500; font-size: 1em;">
+                <img src="https://img.icons8.com/material-outlined/20/1565c0/marker.png" alt="Location" style="margin-right: 8px;"/>
+                Vishakapatnam
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills -->
+    <div id="skills" style="padding: 20px;"></div>
+    <div style="margin-top: 100px;"></div>
+    <section class="about-section" style="align-items: center;margin-top: 100px;">
+        <div style="font-weight:bold; font-size:1.4em;">Skills</div>
+        <div style="height:18px;"></div>
+        <div style="font-size:1.1em; color:#444; text-align:center; margin-bottom: 30px;">
+            Technical skills and proficiency levels
+        </div>
+        <div style="width: 100%; max-width: 600px; margin: 0 auto 40px auto;">
+            <div style="background: #f5faff; border-radius: 12px; border: 2px solid #1565c0; box-shadow: 0 2px 8px rgba(21,101,192,0.08); padding: 32px 24px;">
+                <div style="display: flex; flex-wrap: wrap; gap: 24px; justify-content: center;">
+                    <!-- Skill 1 -->
+                    <div style="display: flex; flex-direction: column; align-items: center; width: 110px; margin-bottom: 18px;">
+                        <img src="https://img.icons8.com/color/48/000000/javascript.png" alt="JavaScript" style="margin-bottom: 8px;"/>
+                        <span style="color: #222; font-size: 1em; font-weight: 500;">JavaScript</span>
+                    </div>
+                    <!-- Skill 2 -->
+                    <div style="display: flex; flex-direction: column; align-items: center; width: 110px; margin-bottom: 18px;">
+                        <img src="https://img.icons8.com/color/48/000000/python.png" alt="Python" style="margin-bottom: 8px;"/>
+                        <span style="color: #222; font-size: 1em; font-weight: 500;">Python</span>
+                    </div>
+                    <!-- Skill 3 -->
+                    <div style="display: flex; flex-direction: column; align-items: center; width: 110px; margin-bottom: 18px;">
+                        <img src="https://img.icons8.com/color/48/000000/java-coffee-cup-logo.png" alt="Java" style="margin-bottom: 8px;"/>
+                        <span style="color: #222; font-size: 1em; font-weight: 500;">Java</span>
+                    </div>
+                    <!-- Skill 4 -->
+                    <div style="display: flex; flex-direction: column; align-items: center; width: 110px; margin-bottom: 18px;">
+                        <img src="https://img.icons8.com/color/48/000000/c-plus-plus-logo.png" alt="C++" style="margin-bottom: 8px;"/>
+                        <span style="color: #222; font-size: 1em; font-weight: 500;">C++</span>
+                    </div>
+                    <!-- Skill 5 -->
+                    <div style="display: flex; flex-direction: column; align-items: center; width: 110px; margin-bottom: 18px;">
+                        <img src="https://img.icons8.com/color/48/000000/c-programming.png" alt="C" style="margin-bottom: 8px;"/>
+                        <span style="color: #222; font-size: 1em; font-weight: 500;">C</span>
+                    </div>
+                    <!-- Skill 6 -->
+                    <div style="display: flex; flex-direction: column; align-items: center; width: 110px; margin-bottom: 18px;">
+                        <img src="https://img.icons8.com/color/48/000000/react-native.png" alt="React" style="margin-bottom: 8px;"/>
+                        <span style="color: #222; font-size: 1em; font-weight: 500;">React</span>
+                    </div>
+                    <!-- Skill 7 -->
+                    <div style="display: flex; flex-direction: column; align-items: center; width: 110px; margin-bottom: 18px;">
+                        <img src="https://img.icons8.com/color/48/000000/html-5--v1.png" alt="HTML" style="margin-bottom: 8px;"/>
+                        <span style="color: #222; font-size: 1em; font-weight: 500;">HTML</span>
+                    </div>
+                    <!-- Skill 8 -->
+                    <div style="display: flex; flex-direction: column; align-items: center; width: 110px; margin-bottom: 18px;">
+                        <img src="https://img.icons8.com/color/48/000000/css3.png" alt="CSS" style="margin-bottom: 8px;"/>
+                        <span style="color: #222; font-size: 1em; font-weight: 500;">CSS</span>
+                    </div>
+                    <!-- Skill 9 -->
+                    <div style="display: flex; flex-direction: column; align-items: center; width: 110px; margin-bottom: 18px;">
+                        <img src="https://img.icons8.com/color/48/000000/nodejs.png" alt="Node.js" style="margin-bottom: 8px;"/>
+                        <span style="color: #222; font-size: 1em; font-weight: 500;">Node.js</span>
+                    </div>
+                    <!-- Skill 10 -->
+                    <div style="display: flex; flex-direction: column; align-items: center; width: 110px; margin-bottom: 18px;">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXpCVrym3sQKRS3_hAnLQIocLuMJorvv0Jiw&s" alt="Express.js" style="margin-bottom: 8px; width: 48px; height: 48px; object-fit: contain;"/>
+                        <span style="color: #222; font-size: 1em; font-weight: 500;">Express.js</span>
+                    </div>
+                    <!-- Skill 11 -->
+                    <div style="display: flex; flex-direction: column; align-items: center; width: 110px; margin-bottom: 18px;">
+                        <img src="https://img.icons8.com/color/48/000000/mongodb.png" alt="MongoDB" style="margin-bottom: 8px;"/>
+                        <span style="color: #222; font-size: 1em; font-weight: 500;">MongoDB</span>
+                    </div>
+                    <!-- Skill 12 -->
+                    <div style="display: flex; flex-direction: column; align-items: center; width: 110px; margin-bottom: 18px;">
+                        <img src="https://img.icons8.com/officel/48/000000/php-logo.png" alt="PHP" style="margin-bottom: 8px;"/>
+                        <span style="color: #222; font-size: 1em; font-weight: 500;">PHP</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <div style="margin-top: 100px;"></div>
+    <section id="contact" class="about-section" style="align-items: center; margin-bottom: 100px;">
+        <div style="font-weight:bold; font-size:1.4em;">Get in Touch</div>
+        <div style="height:18px;"></div>
+        <div style="font-size:1.08em; color:#444; text-align:center; max-width: 500px;">
+            I'm always open to discussing new opportunities, collaborating on projects, or just having a chat about technology. Feel free to reach out!
+        </div>
+        <div style="margin-top: 36px; max-width: 440px; margin-left:auto; margin-right:auto; background: #f5faff; border-radius: 12px; border: 2px solid #1565c0; box-shadow: 0 2px 8px rgba(21,101,192,0.08); padding: 28px 32px;">
+            <div style="font-weight:600; color:#222; font-size:1.12em; margin-bottom: 18px; text-align:center;">
+                Contact Information
+            </div>
+            <div style="display: flex; flex-direction: column; gap: 16px; align-items: center;">
+                <!-- Email -->
+                <a href="mailto:gnanaprasannaduvvu@gmail.com" style="text-decoration: none; width: 100%;">
+                    <div style="display: flex; align-items: center; padding: 8px 0;">
+                        <img src="https://img.icons8.com/material-outlined/24/1565c0/secured-letter.png" alt="Email" style="margin-right: 10px;"/>
+                        <div style="font-size: 1em; color: #222; font-weight: 500;">gnanaprasannaduvvu@gmail.com</div>
+                    </div>
+                </a>
+                <!-- LinkedIn -->
+                <a href="https://www.linkedin.com/in/yourprofile" target="_blank" style="text-decoration: none; width: 100%;">
+                    <div style="display: flex; align-items: center; padding: 8px 0;">
+                        <img src="https://img.icons8.com/material-outlined/24/1565c0/linkedin.png" alt="LinkedIn" style="margin-right: 10px;"/>
+                        <div style="font-size: 1em; color: #222; font-weight: 500;">Duvvu Gnana Prasanna</div>
+                    </div>
+                </a>
+                <!-- Location -->
+                <div style="display: flex; align-items: center; padding: 8px 0; width: 100%;">
+                    <img src="https://img.icons8.com/material-outlined/24/1565c0/marker.png" alt="Location" style="margin-right: 10px;"/>
+                    <div style="font-size: 1em; color: #222; font-weight: 500; text-align:left;">Andhra Pradesh, India</div>
+                </div>
+            </div>
+            <hr style="border: none; border-top: 1px solid #b3c6e0; margin: 28px 0 16px 0;">
+            <div style="font-weight:600; color:#222; font-size:1.08em; text-align:center; margin-bottom: 10px;">
+                Follow Me
+            </div>
+            <div style="display: flex; justify-content: center; gap: 24px;">
+                <!-- Example social icon: LinkedIn -->
+                <a href="https://www.linkedin.com/in/duvvu-gnana-prasanna-0b116b344/" target="_blank" style="text-decoration: none;">
+                    <img src="https://img.icons8.com/material-outlined/32/1565c0/linkedin.png" alt="LinkedIn"/>
+                </a>
+                <!-- Example social icon: GitHub -->
+                <a href="https://github.com/yourusername" target="_blank" style="text-decoration: none;">
+                    <img src="https://img.icons8.com/material-outlined/32/1565c0/github.png" alt="GitHub"/>
+                </a>
+                <!-- Example social icon: Twitter/X (optional, remove if not needed) -->
+                <!--
+                <a href="https://twitter.com/yourusername" target="_blank" style="text-decoration: none;">
+                    <img src="https://img.icons8.com/material-outlined/32/1565c0/twitterx.png" alt="Twitter/X"/>
+                </a>
+                -->
+            </div>
+        </div>
+    </section>
+    <script src="portfolio.js"></script>
+</body>
+</html>
